@@ -109,7 +109,7 @@ If Groq hits a rate limit, mincontext tells you and offers to switch to Ollama. 
 
 ## Web App
 
-Live at [mincontext.dev](https://mincontext.dev) — no setup needed. To run it locally:
+Live at [mincontext-app.vercel.app](https://mincontext-app.vercel.app) — no setup needed. To run it locally:
 
 ### Prerequisites
 

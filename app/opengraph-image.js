@@ -50,7 +50,7 @@ export default function Image() {
             fontFamily: "monospace",
           }}
         >
-          mincontext.dev
+          mincontext-app.vercel.app
         </div>
       </div>
     ),
