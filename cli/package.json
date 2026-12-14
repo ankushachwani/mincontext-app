@@ -4,7 +4,7 @@
   "description": "Find the minimum set of files needed to complete a task in any GitHub repo or local codebase.",
   "type": "module",
   "bin": {
-    "mincontext": "./bin/mincontext.js"
+    "mincontext": "bin/mincontext.js"
   },
   "files": [
     "bin",
@@ -40,7 +40,7 @@
   "homepage": "https://mincontext-app.vercel.app/cli",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ankushachwani/mincontext-app"
+    "url": "git+https://github.com/ankushachwani/mincontext-app.git"
   },
   "bugs": {
     "url": "https://github.com/ankushachwani/mincontext-app/issues"
