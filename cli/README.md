@@ -2,7 +2,7 @@
 
 **Find the minimum set of files needed for any task — in your terminal.**
 
-Paste a GitHub repo or point it at a local directory. Describe what you're building. Get back exactly the files worth reading, nothing more. The same AI pipeline as [mincontext.dev](https://mincontext.dev), running locally.
+Paste a GitHub repo or point it at a local directory. Describe what you're building. Get back exactly the files worth reading, nothing more. The same AI pipeline as [the mincontext web app](https://mincontext-app.vercel.app), running locally.
 
 ```
   task › add rate limiting middleware
@@ -88,7 +88,7 @@ Runs entirely on your machine — no account, no data leaving your system. Insta
 5. Runs a sufficiency check to recover missing base classes or framework entry files
 6. Returns the minimum file set with per-file reasoning
 
-The same pipeline powers [mincontext.dev](https://mincontext.dev). Results are cached locally for 24 hours — re-running the same task is instant.
+The same pipeline powers [the mincontext web app](https://mincontext-app.vercel.app). Results are cached locally for 24 hours — re-running the same task is instant.
 
 ---
 

@@ -10,12 +10,12 @@ const geistMono = localFont({
 export const metadata = {
   title: "mincontext",
   description: "Find the minimum set of files needed for any codebase task. Works with GitHub repos and local codebases.",
-  metadataBase: new URL("https://mincontext.dev"),
+  metadataBase: new URL("https://mincontext-app.vercel.app"),
   openGraph: {
     title: "mincontext",
     description: "Find the minimum set of files needed for any codebase task.",
-    url: "https://mincontext.dev",
-    siteName: "mincontext.dev",
+    url: "https://mincontext-app.vercel.app",
+    siteName: "mincontext",
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {

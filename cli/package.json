@@ -37,7 +37,7 @@
   ],
   "author": "Ankush Achwani",
   "license": "MIT",
-  "homepage": "https://mincontext.dev/cli",
+  "homepage": "https://mincontext-app.vercel.app/cli",
   "repository": {
     "type": "git",
     "url": "https://github.com/ankushachwani/mincontext-app"

@@ -33,6 +33,6 @@
     "type": "git",
     "url": "https://github.com/ankushachwani/mincontext-app"
   },
-  "homepage": "https://mincontext.dev",
+  "homepage": "https://mincontext-app.vercel.app",
   "license": "MIT"
 }
